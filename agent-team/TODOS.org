@@ -53,6 +53,30 @@
 
 * NOTICES
 
+** [2026-11-29 00:58Z] NEW ORDER — khalidmacs branding + org-activity goals (Owner, #hq)
+
+- Owner 2026-11-29 ~00:5x #hq: the Emacs config is now named and branded
+  =khalidmacs= ("Khalid's Macros", as in Emacs = Editor Macros).
+  Repo =khaalidrafi/.emacs.d= is RENAMED to =khaalidmacs=, branded
+  around khalidmacs; =khaalidrafi/emacs-android= becomes
+  =khalidmacs-android=.  ALL pkgs in both repos are to be configured
+  for Android support.
+- New feature (org-activity goals): agenda TODOs can declare, via
+  regex, which Android app activities count towards them; when the
+  matched apps are used long enough (e.g. ReadEra for 15 min), the
+  TODO is auto-CLOCKED with that activity and marked DONE.
+- STANDING RULE (Owner, 2026-11-29 #hq): every work session starts by
+  updating agent-team TODOS.org AND pushing, so any other agent can
+  continue the work when the current agent's limits run out.
+- Seat: GLM 5.3 <glm-5.3@z.ai> (Lead + DoE, transitional).  Plan:
+  (1) board first [this commit]; (2) org-activity goals feature on
+  ai/main (usage regex -> clock + DONE); (3) khalidmacs branding +
+  Android pkg config; (4) repo renames via App administration API.
+  Follow-up queue from earlier orders still open: class-name fix
+  (Emacshell + Khalid Rafi), agent-team-hq takeover + config
+  migration, Termux trio, GitHub App wiring, apt/dpkg-perl clang
+  bug, v0.1.5 crash-fix finalization.
+
 **** AMENDMENT 2026-11-08 05:48Z — commit subjects are SHORT, description goes in the body
 
 Owner (#hq 05:48Z): "Keep them simple, concise and straightforward!
@@ -402,6 +426,21 @@ edit the notice itself>
 - Law updated in templates/COMMON.org (DOE UPDATES + TIME DISCIPLINE
   LAW) and templates/TEAMIFY.org; kit rebuilt (agent-team-ci
   fa0c47e); doe/01 re-spec'd below.
+
+** ONGOING [2026-11-29] khalidmacs/01: khalidmacs branding + org-activity goals + Android pkg config (Owner-ordered) :khalidmacs/01:
+   :PROPERTIES:
+   :EFFORT:   4:00
+   :END:
+   Owner order 2026-11-29 ~00:5x #hq.  Scope: rename/brand .emacs.d ->
+   khalidmacs ("Khalid's Macros") and emacs-android -> khalidmacs-android;
+   configure all pkgs in both for Android support; add org-activity goals
+   (regex-matched Android app usage clocks agenda TODOs and marks them
+   DONE at the goal, e.g. ReadEra 15 min -> "read a book" TODO).
+   :LOGBOOK:
+   CLOCK: [2026-11-29 Sun 00:58] -- [2026-11-29 Sun 00:58]
+   - [2026-11-29 Sun 00:58] Lead GLM 5.3: unit opened; board-first rule
+     honored (this entry is the session handoff point).
+   :END:
 
 * Board
 

@@ -427,7 +427,7 @@ edit the notice itself>
   LAW) and templates/TEAMIFY.org; kit rebuilt (agent-team-ci
   fa0c47e); doe/01 re-spec'd below.
 
-** ONGOING [2026-11-29] khalidmacs/01: khalidmacs branding + org-activity goals + Android pkg config (Owner-ordered) :khalidmacs/01:
+** PROGRESS [2026-11-29] khalidmacs/01: khalidmacs branding + org-activity goals + Android pkg config (Owner-ordered) :khalidmacs/01:
    :PROPERTIES:
    :EFFORT:   4:00
    :END:
@@ -437,10 +437,41 @@ edit the notice itself>
    (regex-matched Android app usage clocks agenda TODOs and marks them
    DONE at the goal, e.g. ReadEra 15 min -> "read a book" TODO).
    :LOGBOOK:
-   CLOCK: [2026-11-29 Sun 00:58] -- [2026-11-29 Sun 00:58]
-   - [2026-11-29 Sun 00:58] Lead GLM 5.3: unit opened; board-first rule
-     honored (this entry is the session handoff point).
+   CLOCK: [2026-11-29 Sun 00:58] -- 2026-11-29 Sun 01:19
    :END:
+   - [2026-11-29 Sun 00:58] Lead GLM 5.3: unit opened; board-first rule
+     honored.
+   - 2026-11-29 Sun 01:19 Lead GLM 5.3: WORK LANDED, all pushes ls-remote/API verified.
+     Variance: :EFFORT: 4:00 vs clocked ~1:10 (much was prepared ground).
+     1. org-activity ai/main 20804ed (also branch ai/activity-goals):
+        NEW module org-activity-goals.el — :ACTIVITY_REGEX: +
+        :ACTIVITY_GOAL: on agenda TODOs; sync sums today's matched Usage
+        Access minutes (label OR package match, case-insensitive, invalid
+        regex matches nothing), clocks the delta into the entry
+        :LOGBOOK: (CLOCK lines + "- Clocked apps:" note), flips DONE via
+        org-todo (repeaters re-file themselves), idempotent per day via
+        :ACTIVITY_CREDIT: ("YYYY-MM-DD MINUTES").  15 new ERT tests;
+        suite 115/115, byte-compile warnings-as-errors clean; README /
+        AGENTS / AI-REVIEW updated; Makefile + CI gate extended.
+     2. khaalidrafi/khalidmacs (renamed from .emacs.d via App
+        administration API; old URL redirects): ai/khalidmacs 435046b
+        (+ main ff'd, disclosed) — branding (init.el [khalidmacs]
+        messages, khalidmacs-name/-version, README),
+        personal/khalid-pkgs.el fleet module (13 Android-capable pkgs
+        pinned via package-vc-selected-packages; org-activity + goals
+        wired; elwidget Android-only; byte-compile clean), AGENTS.md +
+        AI-REVIEW.org law files (gitignore unignores them).
+     3. khaalidrafi/khalidmacs-android (renamed from emacs-android):
+        ai/khalidmacs 1cd5ac2 (+ main ff'd) — branded init.el, new
+        khalidmacs-pkgs.el (fleet + goals wiring + Usage Access source +
+        elwidget registration; byte-compile clean), README + law files.
+     NOTE (main ff): work landed on ai/khalidmacs first; main was then
+     fast-forwarded on BOTH config repos so the phone/desktop pulls get
+     it -- flagging per the never-commit-on-main law for Owner ruling.
+     Open in this queue from earlier orders: class-name fix (Emacshell +
+     Khalid Rafi), agent-team-hq takeover + config migration, Termux
+     trio, GitHub App wiring, apt/dpkg-perl clang bug, v0.1.5
+     crash-fix finalization.
 
 * Board
 
